@@ -1,0 +1,4 @@
+﻿site,scale,feasible,annual_op_cost,service_profit,subsidy_used,subsidy_cap,profit_rate,annual_profit
+C,small,True,739000.0,374096.0,365000.0,365000,0.0001,96.0
+G,large,True,1628500.0,679837.0,949000.0,949000,0.0002,337.0
+H,large,True,1628500.0,681296.0,949000.0,949000,0.0011,1796.0

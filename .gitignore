@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Empty package markers (we use implicit namespace packages)
+**/__init__.py
+
+# Claude / agent internal plan files
+b-*-vectorized-*.md
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude / agent
+.claude/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# LaTeX intermediate
+*.aux
+*.log
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+
+
+#
+paper - Copy.docx
+src/paper
+wry.py

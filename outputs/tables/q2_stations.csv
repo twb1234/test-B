@@ -1,0 +1,4 @@
+﻿site,scale,build_wan,daily_cap,covered_communities,covered_elders,daily_effective_visits,utilization,annual_profit_yuan
+C,small,18,1000,C,1016,1003.4,1.0034,377625.0
+G,large,45,3000,"E,F,G,I",3153,2957.4,0.9858,1630689.0
+H,large,45,3000,"A,B,D,H,J",3409,3048.2,1.0161,1694108.0

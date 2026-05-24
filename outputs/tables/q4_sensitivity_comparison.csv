@@ -1,0 +1,6 @@
+﻿scenario,key,budget_wan,fixed_mult,n_sites,sites,scales,total_build_wan,coverage,avg_satisfaction,total_subsidy_yuan,total_profit_yuan,avg_price_pct_of_base
+基准,baseline,120,1.0,3,"C,G,H","small,large,large",108,0.9924,0.8642,2263000.0,2228.0,85.96
+A: 增长/转移率↑,A_growth,120,1.0,3,"C,G,H","small,large,large",108,0.9449,0.8642,2263000.0,-1518.0,85.69
+B: 固定成本+20%,B_cost,120,1.2,3,"C,G,H","small,large,large",108,0.9924,0.8642,2263000.0,852.0,88.0
+C: 预算→140万,C_budget,140,1.0,4,"A,E,G,I","large,medium,large,small",140,0.9596,0.9764,2555000.0,2114.0,85.35
+D: A+B+C 综合,D_combined,140,1.2,4,"A,E,G,I","large,medium,large,small",140,0.9442,0.9763,2555000.0,2965.0,86.88
